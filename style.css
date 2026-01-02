@@ -1,0 +1,92 @@
+*{
+    font-family: "Poppins";
+    font-size:medium;
+}
+
+
+body{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.send-button{
+    background-color: rgb(25, 135, 84);
+    color: white;
+    padding: 12px 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+#enterchat{
+    padding: 12px ;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 15px;
+    flex-grow: 1;
+    margin-bottom: 10px ;
+}
+
+.inputComponent{
+    display: flex;
+    margin-bottom: 40px;
+    
+}
+
+.app-container{
+    max-width: 600px;
+    margin: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-message-user{
+    display: flex;
+    justify-content: end;
+    /* max-width: 100px; */
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+    
+}
+
+.chat-message-user span{
+    background-color: rgb(238, 238, 238);
+    padding: 10px ;
+    border-radius: 10px ;
+    
+}
+.chat-message-robot{
+    display: flex;
+    justify-content: start;
+    /* max-width: 100px; */
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.chat-message-robot span{
+    background-color: rgb(238, 238, 238);
+    padding: 10px ;
+    border-radius: 10px ;
+}
+
+
+.chat-message-robot img{
+    width: 45px;
+}
+.chat-message-user img{
+    width: 45px;
+}
+
+.chat-messages-container{
+    flex-grow: 1;
+    margin-top: 20px;
+    overflow-y:  scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
